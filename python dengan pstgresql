@@ -1,1 +1,1 @@
-DATABASE_URL=postgresql+psycopg2://openaq_user:PASSWORD_KAMU@localhost:5432/openaq_db
+DATABASE_URL=postgresql+psycopg2://openaq_user:singosari_dev_2026@localhost:5432/openaq_db
