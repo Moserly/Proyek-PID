@@ -1,4 +1,6 @@
+
 from fastapi import FastAPI
+from fastapi.responses import FileResponse
 from sqlalchemy import create_engine, text
 from dotenv import load_dotenv
 import os
@@ -18,9 +20,7 @@ app = FastAPI(
 
 @app.get("/")
 def home():
-    return {
-        "message": "OpenAQ Singosari API berhasil dijalankan"
-    }
+    return FileResponse("frontend/index.html")
 
 
 @app.get("/measurements")
