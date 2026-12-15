@@ -1,1 +1,2 @@
 DATABASE_URL=postgresql+psycopg2://openaq_user:password@localhost:5432/openaq_db
+OPENAQ_API_KEY=isi_api_key_di_sini
